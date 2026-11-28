@@ -53,14 +53,9 @@ function App() {
             <Route path="/search" element={<SearchResultsPage />} />
             <Route path="/register" element={<Register />} />
             <Route path="/login" element={<Login />} />
-            <Route
-              path="/list"
-              element={
-                <ProtectedRoute>
-                  <UserBookList />
-                </ProtectedRoute>
-              }
-            />
+            <Route element={<ProtectedRoute />}>
+              <Route path="/list" element={<UserBookList />} />
+            </Route>
             <Route path="*" element={<NotFoundPage />} />
           </Routes>
         </main>
