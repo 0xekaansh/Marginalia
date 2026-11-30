@@ -66,28 +66,19 @@ Create a PostgreSQL database and run the SQL statements in `server/queries.sql` 
 ```bash
 cd server
 npm install
-```
-Create a `.env` file inside `server/` with your database credentials, session/JWT secret, port, and frontend origin:
-```env
-PORT=3000
-DATABASE_URL=postgresql://user:password@localhost:5432/marginalia
-CLIENT_URL=http://localhost:5173
-SESSION_SECRET=your_secret_key
+cp .env.example .env
 ```
 Start the backend server:
 ```bash
-npm start
+node server.js
 ```
 
 ### 4. Configure & Run the Frontend
 Open a new terminal window:
 ```bash
-cd client
+cd ../client
 npm install
-```
-Create a `.env` file inside `client/`:
-```env
-VITE_API_BASE_URL=http://localhost:3000
+cp .env.example .env
 ```
 Start the Vite development server:
 ```bash
